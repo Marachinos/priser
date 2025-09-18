@@ -9,6 +9,7 @@
         }
         static void Main(string[] args)
         {
+            //Fråga om vilken vara som köpts
             Console.WriteLine("Vad har du köpt för vara?");
             string product = Console.ReadLine();
             Console.WriteLine("Hur många köpte du?");

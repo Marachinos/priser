@@ -12,9 +12,10 @@
             //Fråga om vilken vara som köpts
             Console.WriteLine("Vad har du köpt för vara?");
             string product = Console.ReadLine();
-            //Fråga om antal
+            //Fråga om antal som köpts
             Console.WriteLine("Hur många köpte du?");
             int quantity = Convert.ToInt32(Console.ReadLine());
+            //Fråga vad kostade varan per styck
             Console.WriteLine("Vad kostade varan per styck?");
             double price = Convert.ToDouble(Console.ReadLine());
                 double total = CalculateTotal(product, price, quantity);

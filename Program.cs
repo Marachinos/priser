@@ -1,0 +1,24 @@
+﻿namespace priser
+{
+    internal class Program
+    {
+        static double CalculateTotal(string product, double price, int quantity, double tax = 0.25)
+        {
+            double total = (price * quantity) * (1 + tax);
+            return total;
+        }
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Vad har du köpt för vara?");
+            string product = Console.ReadLine();
+            Console.WriteLine("Hur många köpte du?");
+            int quantity = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Vad kostade varan per styck?");
+            double price = Convert.ToDouble(Console.ReadLine());
+                double total = CalculateTotal(product, price, quantity);
+                double totalExcl = price * quantity;
+            Console.WriteLine($"Du har köpt {quantity} st {product} för {total} kr inkl. moms.");
+            Console.WriteLine($"Du har köpt {quantity} st {product} för {totalExcl} kr exkl. moms.");
+        }    
+    }
+}

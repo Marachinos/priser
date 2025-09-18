@@ -12,6 +12,7 @@
             //Fråga om vilken vara som köpts
             Console.WriteLine("Vad har du köpt för vara?");
             string product = Console.ReadLine();
+            //Fråga om antal
             Console.WriteLine("Hur många köpte du?");
             int quantity = Convert.ToInt32(Console.ReadLine());
             Console.WriteLine("Vad kostade varan per styck?");

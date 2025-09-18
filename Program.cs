@@ -17,9 +17,10 @@
             double price = Convert.ToDouble(Console.ReadLine());
                 double total = CalculateTotal(product, price, quantity);
                 double totalExcl = price * quantity;
-            Console.WriteLine("----- Kvitto -----");
+            Console.WriteLine("--------------- Kvitto ---------------");
             Console.WriteLine($"Du har köpt {quantity} st {product} för {total} kr inkl. moms.");
             Console.WriteLine($"Du har köpt {quantity} st {product} för {totalExcl} kr exkl. moms.");
+            Console.WriteLine("---------------------------------------");
         }    
     }
 }

@@ -1,4 +1,7 @@
-﻿namespace priser
+﻿using System;
+using System.Globalization;
+
+namespace prices
 {
     internal class Program
     {
@@ -21,10 +24,15 @@
                 double total = CalculateTotal(product, price, quantity);
                 double totalExcl = price * quantity;
             //Skriv ut kvitto
-            Console.WriteLine("--------------- Kvitto ---------------");
-            Console.WriteLine($"Du har köpt {quantity} st {product} för {total} kr inkl. moms.");
-            Console.WriteLine($"Du har köpt {quantity} st {product} för {totalExcl} kr exkl. moms.");
-            Console.WriteLine("---------------------------------------");
+            Console.ForegroundColor = ConsoleColor.DarkMagenta;
+            Console.WriteLine("--------------------- Kvitto --------------------");
+            Console.ResetColor();
+            Console.WriteLine($"Du har köpt {quantity} st {product} för {total.ToString("C", CultureInfo.GetCultureInfo("sv-SE"))} inkl. moms.");
+            Console.WriteLine($"Du har köpt {quantity} st {product} för {totalExcl.ToString("C", CultureInfo.GetCultureInfo("sv-SE"))} exkl. moms.");
+            Console.WriteLine($"Moms: {(total - totalExcl).ToString("C", CultureInfo.GetCultureInfo("sv-SE"))}");
+            Console.ForegroundColor = ConsoleColor.DarkMagenta;
+            Console.WriteLine("----------------- Slut på kvittot ---------------");
+            Console.ResetColor();
         }    
     }
 }
